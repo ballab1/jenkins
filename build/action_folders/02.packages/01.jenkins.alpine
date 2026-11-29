@@ -6,6 +6,7 @@ declare -a PKGS=( coreutils
                   git
                   openssh-client
                   openssh
+                  shadow
                   sudo
                   tini
                   ttf-dejavu
