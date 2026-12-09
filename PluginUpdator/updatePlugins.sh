@@ -36,7 +36,7 @@ docker run --rm \
            --volume "${TOOLS}/../versions":/home/groovy/versions \
            --workdir /home/groovy \
            --user "$2" \
-           ${DOCKER_REGISTRY:-}docker.io/groovy:2.6-jre-alpine \
+           ${DOCKER_REGISTRY:-}docker.io/groovy:6.0.0-jdk25-alpine \
            groovy scripts/latestPlugins.groovy
 
 set +o verbose
